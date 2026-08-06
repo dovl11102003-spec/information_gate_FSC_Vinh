@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng thông tin FSC VINH</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Be Vietnam Pro', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .dark body {
+            background-color: #111827;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Background container with a placeholder image */
+        .background-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            /* Using a placeholder for the local 'nen.jpg' file */
+            background-image: url('nen2.jpg'); 
+            background-size: cover;
+            background-position: center;
+            opacity: 0.7; 
+        }
+        /* Make body background transparent to see the container behind it */
+        body {
+            background-color: transparent !important;
+        }
+    </style>
+</head>
+<body class="text-gray-900 dark:text-gray-100 pb-24">
+    
+    <div class="background-container"></div>
+    
+    <header class="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-20">
+        <div class="container mx-auto max-w-7xl p-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <svg class="h-8 w-8 text-blue-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" />
+                </svg>
+                <span class="text-xl font-bold text-gray-800 dark:text-white">Cổng thông tin FSC VINH</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-gray-600 dark:text-gray-300 hidden sm:inline">FSC VINH - Mọi thông tin, chỉ một chạm</span>
+                <button id="darkModeToggler" class="p-2 rounded-full bg-gray-100 dark:bg-gray-700 hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container mx-auto max-w-7xl p-4 sm:p-6 md:p-8">
+        <main class="grid grid-cols-1 gap-y-12">
+
+            <div>
+                <h2 class="text-xl font-bold border-l-4 border-blue-500 pl-4 text-white" style="text-shadow: 0 1px 3px rgba(0,0,0,0.4);">Hệ thống</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mt-6">
+                    <div onclick="window.open('https://vnedu.vn/', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <a href="http://huongdancsdl.quanlytruonghoc.vn/" target="_blank" onclick="event.stopPropagation();" class="absolute top-3 right-3 z-10 text-gray-400 hover:text-blue-500 transition-colors" title="Xem tài liệu hướng dẫn">
+                            <div class="bg-gray-200 dark:bg-gray-700 rounded-md p-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                            </div>
+                        </a>
+                        <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m16 0L12 3 4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">CSDL</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Dữ liệu ngành Giáo dục Nghệ An</p>
+                    </div>
+                    <div onclick="window.open('https://fsp.fpt.edu.vn', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <a href="https://drive.google.com/file/d/1k0C5-6EJc0Ltyehw7kWbqK34nUcumNf0/view?usp=drive_link" target="_blank" onclick="event.stopPropagation();" class="absolute top-3 right-3 z-10 text-gray-400 hover:text-blue-500 transition-colors" title="Xem tài liệu hướng dẫn">
+                           <div class="bg-gray-200 dark:bg-gray-700 rounded-md p-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                            </div>
+                        </a>
+                        <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">FSP</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Quản lý đào tạo FPT</p>
+                    </div>
+                    <div onclick="window.open('https://drive.google.com/drive/folders/1FHW5gFNpExcxV2ld4VCkOdrc-KPVv66H?usp=drive_link', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.905 59.905 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0l-.07.002z" />
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">EOS</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Hệ thống khảo thí online</p>
+                    </div>
+                    <div onclick="window.open('https://truong.csdl.moet.gov.vn/Login.aspx?dv=C1', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H4a3 3 0 00-3 3v8a3 3 0 003 3z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Moet</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">CSDL Ngành GD&ĐT</p>
+                    </div>
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Soon</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Coming soon</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 class="text-xl font-bold border-l-4 border-green-500 pl-4 text-white" style="text-shadow: 0 1px 3px rgba(0,0,0,0.4);">Yêu cầu</h2>
+                 <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mt-6">
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-green-100 dark:bg-green-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Đổi tiết</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Gửi đơn</p>
+                    </div>
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <a href="https://drive.google.com/drive/folders/11ITlBmA37BFcY9ZLV-NqvOE5PXzZYk6w?usp=sharing" target="_blank" onclick="event.stopPropagation();" class="absolute top-3 right-3 z-10 text-gray-400 hover:text-blue-500 transition-colors" title="Xem tài liệu hướng dẫn">
+                           <div class="bg-gray-200 dark:bg-gray-700 rounded-md p-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                            </div>
+                        </a>
+                        <div class="bg-green-100 dark:bg-green-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Book phòng</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Quản lý và đặt phòng</p>
+                    </div>
+                    <div onclick="window.open('https://ssc.fpt.edu.vn/', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-green-100 dark:bg-green-900 p-4 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.536L15.232 5.232z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">SSC</h3>
+                         <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Trình ký</p>
+                    </div>
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <a href="https://drive.google.com/drive/folders/11ITlBmA37BFcY9ZLV-NqvOE5PXzZYk6w?usp=sharing" target="_blank" onclick="event.stopPropagation();" class="absolute top-3 right-3 z-10 text-gray-400 hover:text-blue-500 transition-colors" title="Xem tài liệu hướng dẫn">
+                           <div class="bg-gray-200 dark:bg-gray-700 rounded-md p-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                            </div>
+                        </a>
+                        <div class="bg-green-100 dark:bg-green-900 p-4 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.626zM12 15.75h.007v.008H12v-.008z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Hỗ trợ</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Cơ sở vật chất, kỹ thuật và IT</p>
+                    </div>
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-green-100 dark:bg-green-900 p-4 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                               <path stroke-linecap="round" stroke-linejoin="round" d="M3 12.75V9.75A2.25 2.25 0 015.25 7.5h13.5A2.25 2.25 0 0121 9.75v3A2.25 2.25 0 0118.75 15H18l-1.5 2.25H7.5L6 15H5.25A2.25 2.25 0 013 12.75z" />
+                               <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 10.5h9M7.5 13.5h9M8.25 19.5h.75M15.75 19.5h.75M8.25 7.5h7.5" />
+                           </svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Thẻ Taxi</h3>
+                         <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Đăng ký sử dụng thẻ Taxi</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                 <h2 class="text-xl font-bold border-l-4 border-red-500 pl-4 text-white" style="text-shadow: 0 1px 3px rgba(0,0,0,0.4);">Quy trình & Tác vụ</h2>
+                 <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mt-6">
+                    <div onclick="window.open('https://docs.google.com/spreadsheets/d/156R3Ih171RT6LKesw8Q8I8WMywgZI8-GgxwlzWGFvrI/edit?usp=sharing', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-red-100 dark:bg-red-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Hồ sơ</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Kho tài liệu</p>
+                    </div>
+                    <div onclick="window.open('https://qms.fpt.com', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-red-100 dark:bg-red-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">QMS</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Quy trình chất lượng</p>
+                    </div>
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-red-100 dark:bg-red-900 p-4 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" > <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /> </svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Thư viện</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Tra cứu sách</p>
+                    </div>
+                    <div onclick="window.open('#','_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-red-100 dark:bg-red-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">VĂN BẢN</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Văn bản đi - đến</p>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                 <h2 class="text-xl font-bold border-l-4 border-yellow-500 pl-4 text-white" style="text-shadow: 0 1px 3px rgba(0,0,0,0.4);">App</h2>
+                 <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4 mt-6">
+                    <div onclick="window.open('https://drive.google.com/file/d/1CNr7Qe1XJlnt_LGADokAsWoGve2Rm8u3/view?usp=sharing', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                       <a href="https://drive.google.com/file/d/1HMzA8-CVBkhvMjMphzwHSCHPKTTPOCkc/view?usp=drive_link" target="_blank" onclick="event.stopPropagation();" class="absolute top-3 right-3 z-10 text-gray-400 hover:text-blue-500 transition-colors" title="Xem tài liệu hướng dẫn">
+                            <div class="bg-gray-200 dark:bg-gray-700 rounded-md p-1.5">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" /></svg>
+                            </div>
+                        </a>
+                        <div class="bg-yellow-100 dark:bg-yellow-900 p-4 rounded-full">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9.75 17L9.25 17M14.25 17L14.75 17M20 12c0 4.4183-3.5817 8-8 8s-8-3.5817-8-8c0-4.41827 3.58173-8 8-8s8 3.58173 8 8z" /><path stroke-linecap="round" stroke-linejoin="round" d="M12 9V15" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">MyFPTschool</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Ứng dụng dành cho cha mẹ học sinh</p>
+                    </div>
+                    <div onclick="window.open('#', '_blank')" class="card-hover relative cursor-pointer flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800 rounded-xl shadow-md border border-black">
+                        <div class="bg-yellow-100 dark:bg-yellow-900 p-4 rounded-full">
+                           <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-yellow-500" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10v4.75M12 10v4.75M9 10v4.75M18 10h1.25M17.25 15.5h1.25M18 10v-.25m-6 5.5v.25m-3.25 0v.25M15.25 15.5H18m0 0a2 2 0 100 4 2 2 0 000-4zM15 15.5H9m-3 0H5.5m0 0a2 2 0 100 4 2 2 0 000-4zM2.25 10H5m0 0v-2.5a2 2 0 012-2h10a2 2 0 012 2V10m-3.5 0h-5" /></svg>
+                        </div>
+                        <h3 class="font-semibold mt-4 text-gray-800 dark:text-gray-200">Bus</h3>
+                        <p class="text-sm mt-2 text-gray-500 dark:text-gray-400">Theo dõi xe đưa đón học sinh</p>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <footer class="fixed bottom-0 left-0 w-full p-4 bg-white border-t border-gray-200 shadow md:flex md:items-center md:justify-between md:p-6 dark:bg-gray-800 dark:border-gray-600">
+        <span class="text-sm text-gray-500 sm:text-center dark:text-gray-400">© 2026 <a href="#" class="hover:underline">Bản quyền thuộc DoNT17</a>. Tất cả quyền được bảo lưu.</span>
+        <ul class="flex flex-wrap items-center mt-3 text-sm font-medium text-gray-500 dark:text-gray-400 sm:mt-0">
+            <li><a href="#" class="hover:underline me-4 md:me-6">Về chúng tôi</a></li>
+            <li><a href="#" class="hover:underline me-4 md:me-6">Chính sách</a></li>
+            <li><a href="#" class="hover:underline">Liên hệ</a></li>
+        </ul>
+    </footer>
+
+<script>
+    // Dark mode toggler functionality
+    const darkModeToggler = document.getElementById('darkModeToggler');
+    const htmlEl = document.documentElement;
+
+    // Check for saved theme in localStorage
+    if (localStorage.getItem('theme') === 'dark') {
+        htmlEl.classList.add('dark');
+    }
+
+    // Add click event listener to the toggler button
+    darkModeToggler.addEventListener('click', () => {
+        htmlEl.classList.toggle('dark');
+        // Save the current theme to localStorage
+        if (htmlEl.classList.contains('dark')) {
+            localStorage.setItem('theme', 'dark');
+        } else {
+            localStorage.setItem('theme', 'light');
+        }
+    });
+</script>
+</body>
+</html>
+<!--su-->
